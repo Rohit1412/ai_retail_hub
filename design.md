@@ -9,10 +9,6 @@ The design prioritizes low latency (<2 seconds response time), offline resilienc
 ## Architecture
 
 ### High-Level Architecture
-
-```mermaid
-graph TB
- 
 ### System Architecture Diagram
 
 ```mermaid
@@ -571,3 +567,4 @@ When multiple voice commands are received concurrently, the final inventory stat
 | Database Query Latency | <100ms | P95 latency |
 | Cache Hit Rate | >80% | Redis hit ratio |
 | Offline Sync Time | <5 seconds | Per command |
+
